@@ -1,0 +1,29 @@
+print("Hello, World!")
+
+
+number = int(input("Enter a positive number and we'll see if it can be obtained with 2 to some power. "))
+
+count = 1
+p = 2
+
+
+if (number < 2):
+    print("Any number less than 2 cannot be obtained here.")
+
+if (number == 2):
+    print("2 to the power of 1 equals 2.")
+    
+
+#compute until p equals either the number or is bigger than the number
+while (p < number):
+    p = p * 2
+    count = count + 1
+
+    #if p ends up being bigger than the number given, then it cannot be obtained with 2 to any power by itself
+    if(p > number):
+        print("Sorry, this number cannot be obtained with 2 to any power.")
+        break
+
+    #if p is equal to the number, then print 2 to the power of count (the exponent) equals the number entered
+    elif(p == number):
+        print("2 to the power of ", count, "equals ", number, ".")
